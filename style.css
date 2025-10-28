@@ -1,0 +1,298 @@
+body {
+  background-color: #000;
+  color: #d5f0f0;
+  font-family: 'Rajdhani', Helvetica, sans-serif;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #00ff99; /* glowing green Alien-style accent */
+}
+
+/* Optional green glow on hover */
+h2:hover, .nav-link:hover {
+  text-shadow: 0 0 8px #00ff99;
+}
+
+.alien-title {
+  font-family: 'Orbitron', sans-serif;
+  color: #00ff99;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #00ff99;
+  width: 0;
+  animation: typing 4s steps(30, end) forwards, blink 1s step-end infinite;
+}
+
+/* The typing reveal */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+.Jerry {
+  color: #00ff99;
+  text-shadow: 0 0 5px #00ff99, 0 0 10px #009266, 0 0 20px #006644;
+  animation: flicker 3s infinite;
+}
+
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.8;
+  }
+}
+
+/* The blinking cursor effect */
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.alien-title {
+  text-shadow: 0 0 5px #00ff99, 0 0 20px #00ff99;
+  animation: typing 4s steps(30, end) forwards, blink 1s step-end infinite, glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #00ff99, 0 0 10px #009266; }
+  to { text-shadow: 0 0 20px #00ff99, 0 0 40px #009266; }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/*Hero*/
+.container h1{
+  color:#d5f0f0 !important;
+}
+
+.Jerry {
+  color:#009266 !important;
+}
+.hero-img {
+  width: 80%;
+  max-width: 350px; /* limits it from getting too large */
+  border-radius: 10px;
+  border: 2px solid #00ff99;
+  box-shadow: 0 0 20px #009266;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional: make it glow and scale slightly on hover */
+.hero-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #00ff99;
+}
+
+/*Header/Nav*/
+header {
+  border-bottom: 2px solid #009266;
+  background-color: #111;
+}
+
+.nav-link {
+  color: #009266 !important;
+}
+
+.nav-link.active {
+  background-color: #d5f0f0 !important;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #2f4b6e !important;
+}
+
+/*Section Titles*/
+#title1 h2, #title2 h2, #title3 h2, .contact-container h2 {
+  text-align: center;
+  margin: 50px 0 20px;
+  color:#d5f0f0;
+}
+
+#me {
+  color:#009266;
+}
+
+/*About Me*/
+.about-me-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas: 
+  "box-1 box-1"
+  "box-2 box-3";
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 1000px;
+  gap: 40px;
+
+}
+
+#title1 {
+  grid-area: box-1;
+}
+
+.about-one {
+  grid-area: box-2;
+}
+
+.about-two {
+  grid-area: box-3;
+}
+
+.about {
+  border: 2px solid #009266;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #111;
+}
+
+.about h2 {
+  color:#009266;
+  font-weight: bold;
+}
+
+ul {
+  font-size: 30px;
+}
+
+/*Projects*/
+.project-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas: 
+  "box-1 box-1"
+  "box-2 box-3";
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 1000px;
+  gap: 40px;
+}
+
+.project {
+  text-align: center;
+  border: 2px solid #009266;
+  padding: 20px;
+  background-color: #111;
+  border-radius: 10px;
+}
+
+#title2 {
+  grid-area: box-1;
+}
+
+.one {
+  grid-area: box-2;
+}
+
+.two {
+  grid-area: box-3;
+}
+
+.project img {
+  width: 270px;
+  height: 250px;
+  border: 5px solid #2f4b6e;
+  margin: 10px auto 25px auto
+}
+
+.project h4 {
+  color: #009266;
+  font-weight: bold;
+}
+
+/*Work Experience*/
+.resume-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas: 
+  "box-1 box-1"
+  "box-2 box-3";
+  margin: 0 auto;
+  padding: 20px;
+  gap: 40px;
+  max-width: 1000px;
+}
+
+#title3 {
+  grid-area: box-1;
+}
+
+.one {
+  grid-area: box-2;
+}
+
+.two {
+  grid-area: box-3;
+}
+
+.job {
+  border: 2px solid #009266;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #111;
+}
+
+.job h3, h4 {
+  color:#009266;
+  font-weight: bolder;
+}
+
+/*Contact Me/Footer*/
+.contact-container, .footer-container {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.contact-container h2 {
+  color:#009266;
+  font-weight: bold;
+}
+
+.footer-container {
+  border-top: 1px solid #009266;
+  padding-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .about-me-container,
+  .resume-container,
+  .project-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .about-me-container {
+    grid-template-areas:
+      "box-1"
+      "box-2"
+      "box-3";
+  }
+
+  .resume-container,
+  .project-container {
+    grid-template-areas:
+      "box-1"
+      "box-2"
+      "box-3";
+  }
+}
+@media (max-width: 768px) {
+  .hero-img {
+    width: 70%;
+    max-width: 250px;
+    margin: 0 auto;
+    display: block;
+  }
+}
